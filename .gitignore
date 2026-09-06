@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+.ipynb_checkpoints/
+
+# PyInstaller build output - собранное приложение выкладывается в GitHub Releases,
+# не в саму историю репозитория (десятки МБ бинарника).
+build/
+dist/
+*.spec
